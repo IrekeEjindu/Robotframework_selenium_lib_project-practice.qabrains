@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.14.0 on win32)" generated="2026-05-27T14:11:25.079037" rpa="false" schemaversion="5">
+<suite id="s1" name="NewUserFunctionality" source="C:\Users\user\PycharmProjects\Qa_brain_test\NewUserFunctionality.robot">
+<test id="s1-t1" name="Register New User Successfully" line="8">
+<kw name="Inputing Required Fields for New User" owner="MyKeywords">
+<kw name="Open Homepage" owner="MyKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-27T14:11:25.847297" level="INFO">Opening browser 'Chrome' to base url 'https://practice.qabrains.com'.</msg>
+<msg time="2026-05-27T14:14:03.101028" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.179); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-27T14:11:25.846815" elapsed="165.213571"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-27T14:14:11.061209" elapsed="0.187751"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${EMAIL_FIELD_ID}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-27T14:14:11.249392" elapsed="0.283979"/>
+</kw>
+<doc>Opens the Qabrains homepage in the specified browser.</doc>
+<status status="PASS" start="2026-05-27T14:11:25.845838" elapsed="165.687951"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${REGISTRATION_LINK_XPATH}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-27T14:14:11.534408" elapsed="0.712801"/>
+</kw>
+<kw name="Wait and Click Element" owner="MyKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-05-27T14:14:12.248711" elapsed="0.059191"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-27T14:14:12.309056" level="INFO">Clicking element 'id:registration'.</msg>
+<arg>${locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-27T14:14:12.308404" elapsed="0.183390"/>
+</kw>
+<arg>${REGISTRATION_LINK_XPATH}</arg>
+<status status="PASS" start="2026-05-27T14:14:12.247798" elapsed="0.244357"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${NAME_FIELD_ID}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-27T14:14:12.492547" elapsed="2.182280"/>
+</kw>
+<kw name="Wait and Input Text" owner="MyKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-05-27T14:14:14.676917" elapsed="0.050565"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-27T14:14:14.728858" level="INFO">Typing text 'Agbai Emmanuel' into text field 'id:name'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-27T14:14:14.728008" elapsed="0.264975"/>
+</kw>
+<arg>${NAME_FIELD_ID}</arg>
+<arg>${NEW_USER_NAME}</arg>
+<status status="PASS" start="2026-05-27T14:14:14.675751" elapsed="0.317585"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2026-05-27T14:14:14.994484" level="INFO">Selecting options from selection list 'id:country' by value Nigeria.</msg>
+<arg>${COUNTRY_FIELD_ID}</arg>
+<arg>${NEW_USER_COUNTRY}</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2026-05-27T14:14:14.993724" elapsed="0.161907"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2026-05-27T14:14:15.156797" level="INFO">Selecting options from selection list 'id:account' by value Government Job.</msg>
+<arg>${ACCOUNT_TYPE_FIELD_ID}</arg>
+<arg>${NEW_USER_ACCOUNT_TYPE}</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2026-05-27T14:14:15.156104" elapsed="0.105998"/>
+</kw>
+<kw name="Wait and Input Text" owner="MyKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-05-27T14:14:15.264333" elapsed="0.046509"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-27T14:14:15.312007" level="INFO">Typing text 'emyle40@gmail.com' into text field 'id:email'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-27T14:14:15.311339" elapsed="0.240030"/>
+</kw>
+<arg>${EMAIL_FIELD_ID}</arg>
+<arg>${NEW_USER_EMAIL}</arg>
+<status status="PASS" start="2026-05-27T14:14:15.262503" elapsed="0.289468"/>
+</kw>
+<kw name="Wait and Input Text" owner="MyKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-05-27T14:14:15.553886" elapsed="0.041030"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-27T14:14:15.595930" level="INFO">Typing text 'Password123' into text field 'id:password'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-27T14:14:15.595247" elapsed="0.230952"/>
+</kw>
+<arg>${PASSWORD_FIELD_ID}</arg>
+<arg>${NEW_USER_PASSWORD}</arg>
+<status status="PASS" start="2026-05-27T14:14:15.552579" elapsed="0.274038"/>
+</kw>
+<kw name="Wait and Input Text" owner="MyKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-05-27T14:14:15.827965" elapsed="0.045676"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-27T14:14:15.874628" level="INFO">Typing text 'Password123' into text field 'id:confirm_password'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-27T14:14:15.874044" elapsed="0.170423"/>
+</kw>
+<arg>${CONFIRM_PASSWORD_FIELD_ID}</arg>
+<arg>${NEW_USER_CONFIRM_PASSWORD}</arg>
+<status status="PASS" start="2026-05-27T14:14:15.827228" elapsed="0.217538"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${SIGNUP_BUTTON_XPATH}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-05-27T14:14:16.045090" elapsed="0.398838"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${SIGNUP_BUTTON_XPATH}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-05-27T14:14:16.444729" elapsed="0.074435"/>
+</kw>
+<kw name="Wait and Click Element" owner="MyKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-05-27T14:14:16.520907" elapsed="0.027583"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-27T14:14:16.549463" level="INFO">Clicking element 'xpath://*[@id="inner-body"]/div/div[1]/form/button'.</msg>
+<arg>${locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-27T14:14:16.548892" elapsed="0.108447"/>
+</kw>
+<arg>${SIGNUP_BUTTON_XPATH}</arg>
+<status status="PASS" start="2026-05-27T14:14:16.519825" elapsed="0.137758"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${SUCCESS_REGISTRATION_MESSAGE_XPATH}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-27T14:14:16.657818" elapsed="2.514943"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-27T14:14:19.234723" level="INFO">Current page contains text 'Registration Successful'.</msg>
+<arg>${SUCCESS_REGISTRATION_MESSAGE}</arg>
+<arg>10s</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-27T14:14:19.173229" elapsed="0.061877"/>
+</kw>
+<doc>This keyword creates a new user with the provided details.</doc>
+<status status="PASS" start="2026-05-27T14:11:25.845182" elapsed="173.390252"/>
+</kw>
+<doc>This test case verifies that a new user can be registered successfully on the Qabrains website.</doc>
+<status status="PASS" start="2026-05-27T14:11:25.843815" elapsed="173.392070"/>
+</test>
+<doc>This file contains test cases to verify the Create New User Functionality of the Qabrains website.</doc>
+<status status="PASS" start="2026-05-27T14:11:25.108533" elapsed="174.128793"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="NewUserFunctionality" id="s1" pass="1" fail="0" skip="0">NewUserFunctionality</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-05-27T14:14:03.101028" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.179); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+</errors>
+</robot>

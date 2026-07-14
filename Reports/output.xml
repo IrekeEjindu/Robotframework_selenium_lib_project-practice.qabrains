@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.0 on win32)" generated="2026-05-20T12:38:42.896815" rpa="false" schemaversion="5">
+<suite id="s1" name="PageObjectApproach homepage login" source="C:\Users\user\PycharmProjects\Qa_brain_test\PageObjectApproach_homepage_login.robot">
+<test id="s1-t1" name="Verify Logo and Sign In Button Presence" line="9">
+<kw name="Verify Logo and SignIn Button Is Visible" owner="MyKeywords">
+<kw name="Open Homepage" owner="MyKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:38:43.718505" level="INFO">Opening browser 'Chrome' to base url 'https://practice.qabrains.com'.</msg>
+<msg time="2026-05-20T12:38:44.168129" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-20T12:38:43.718012" elapsed="9.977294"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-20T12:38:53.695921" elapsed="0.079294"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${EMAIL_FIELD_ID}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T12:38:53.775728" elapsed="0.165252"/>
+</kw>
+<doc>Opens the Qabrains homepage in the specified browser.</doc>
+<status status="PASS" start="2026-05-20T12:38:43.716326" elapsed="10.225795"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LOGO_XPATH}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T12:38:53.942902" elapsed="0.030490"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${SIGN_IN_BUTTON_XPATH}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T12:38:53.973801" elapsed="0.028287"/>
+</kw>
+<doc>Verifies that the logo and sign-in button are visible on the homepage.</doc>
+<status status="PASS" start="2026-05-20T12:38:43.715005" elapsed="10.287614"/>
+</kw>
+<doc>This test case checks if the logo and sign-in button are present on the homepage.</doc>
+<status status="PASS" start="2026-05-20T12:38:43.713149" elapsed="10.290546"/>
+</test>
+<test id="s1-t2" name="Valid Login" line="13">
+<kw name="Login With Valid Credentials" owner="MyKeywords">
+<kw name="Open Homepage" owner="MyKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:38:54.010981" level="INFO">Opening browser 'Chrome' to base url 'https://practice.qabrains.com'.</msg>
+<msg time="2026-05-20T12:38:54.228396" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-20T12:38:54.010274" elapsed="12.401130"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-20T12:39:06.411676" elapsed="0.050702"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${EMAIL_FIELD_ID}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T12:39:06.463144" elapsed="0.077580"/>
+</kw>
+<doc>Opens the Qabrains homepage in the specified browser.</doc>
+<status status="PASS" start="2026-05-20T12:38:54.009443" elapsed="12.531882"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:39:06.543319" level="INFO">Typing text 'qa_testers@qabrains.com' into text field 'id:email'.</msg>
+<arg>${EMAIL_FIELD_ID}</arg>
+<arg>${VALID_EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:39:06.542032" elapsed="0.303017"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:39:06.846249" level="INFO">Typing text 'Password123' into text field 'id:password'.</msg>
+<arg>${PASSWORD_FIELD_ID}</arg>
+<arg>${VALID_PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:39:06.845527" elapsed="0.216551"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:39:07.065398" level="INFO">Clicking button 'xpath://*[@id="home-page"]/div/div[1]/form/button'.</msg>
+<arg>${LOGIN_BUTTON_XPATH}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:39:07.063171" elapsed="0.223277"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${SUCCESS_MESSAGE_XPATH}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T12:39:07.286952" elapsed="4.855956"/>
+</kw>
+<doc>Logs in with valid email and password.</doc>
+<status status="PASS" start="2026-05-20T12:38:54.008446" elapsed="18.134716"/>
+</kw>
+<doc>This test case verifies that a user can log in with valid credentials.</doc>
+<status status="PASS" start="2026-05-20T12:38:54.005594" elapsed="18.138118"/>
+</test>
+<test id="s1-t3" name="Login in an Invalid Email" line="17">
+<kw name="Login With Invalid Email" owner="MyKeywords">
+<kw name="Open Homepage" owner="MyKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:39:12.149601" level="INFO">Opening browser 'Chrome' to base url 'https://practice.qabrains.com'.</msg>
+<msg time="2026-05-20T12:39:12.324961" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-20T12:39:12.149147" elapsed="3.567089"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-20T12:39:15.717946" elapsed="9.038603"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${EMAIL_FIELD_ID}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T12:39:24.757000" elapsed="0.146996"/>
+</kw>
+<doc>Opens the Qabrains homepage in the specified browser.</doc>
+<status status="PASS" start="2026-05-20T12:39:12.148522" elapsed="12.756035"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:39:24.905658" level="INFO">Typing text 'invalid_user@qabrains.com' into text field 'id:email'.</msg>
+<arg>${EMAIL_FIELD_ID}</arg>
+<arg>${INVALID_EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:39:24.904895" elapsed="0.220124"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:39:25.126232" level="INFO">Typing text 'Password123' into text field 'id:password'.</msg>
+<arg>${PASSWORD_FIELD_ID}</arg>
+<arg>${VALID_PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:39:25.125413" elapsed="0.165118"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:39:25.291600" level="INFO">Clicking button 'xpath://*[@id="home-page"]/div/div[1]/form/button'.</msg>
+<arg>${LOGIN_BUTTON_XPATH}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:39:25.291120" elapsed="0.148694"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ERROR_MESSAGE_XPATH}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T12:39:25.440187" elapsed="4.650567"/>
+</kw>
+<doc>Logs in with an invalid email and valid password.</doc>
+<status status="PASS" start="2026-05-20T12:39:12.147622" elapsed="17.943357"/>
+</kw>
+<doc>This test case verifies that a user cannot log in with invalid email.</doc>
+<status status="PASS" start="2026-05-20T12:39:12.146126" elapsed="17.945364"/>
+</test>
+<test id="s1-t4" name="Login with an Invalid Password" line="21">
+<kw name="Login With Invalid Password" owner="MyKeywords">
+<kw name="Open Homepage" owner="MyKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:39:30.096047" level="INFO">Opening browser 'Chrome' to base url 'https://practice.qabrains.com'.</msg>
+<msg time="2026-05-20T12:39:30.290957" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-20T12:39:30.095631" elapsed="10.669919"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-20T12:39:40.766042" elapsed="0.155525"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${EMAIL_FIELD_ID}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T12:39:40.921994" elapsed="0.084579"/>
+</kw>
+<doc>Opens the Qabrains homepage in the specified browser.</doc>
+<status status="PASS" start="2026-05-20T12:39:30.095086" elapsed="10.911640"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:39:41.007522" level="INFO">Typing text 'qa_testers@qabrains.com' into text field 'id:email'.</msg>
+<arg>${EMAIL_FIELD_ID}</arg>
+<arg>${VALID_EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:39:41.006926" elapsed="0.205419"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:39:41.213572" level="INFO">Typing text 'invalid_password' into text field 'id:password'.</msg>
+<arg>${PASSWORD_FIELD_ID}</arg>
+<arg>${INVALID_PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:39:41.212766" elapsed="0.265088"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:39:41.478981" level="INFO">Clicking button 'xpath://*[@id="home-page"]/div/div[1]/form/button'.</msg>
+<arg>${LOGIN_BUTTON_XPATH}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:39:41.478295" elapsed="0.155589"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ERROR_MESSAGE_XPATH}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T12:39:41.634302" elapsed="4.934484"/>
+</kw>
+<doc>Logs in with a valid email and invalid password.</doc>
+<status status="PASS" start="2026-05-20T12:39:30.094248" elapsed="16.474682"/>
+</kw>
+<doc>This test case verifies that a user cannot log in with invalid password.</doc>
+<status status="PASS" start="2026-05-20T12:39:30.092527" elapsed="16.476824"/>
+</test>
+<test id="s1-t5" name="Verify Error Messages are Valid" line="25">
+<kw name="Invalid Login Scenarios" owner="MyKeywords">
+<kw name="Open Homepage" owner="MyKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:39:46.572792" level="INFO">Opening browser 'Chrome' to base url 'https://practice.qabrains.com'.</msg>
+<msg time="2026-05-20T12:39:46.784254" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-20T12:39:46.572357" elapsed="24.271397"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-20T12:40:10.844043" elapsed="0.070746"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${EMAIL_FIELD_ID}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T12:40:10.915290" elapsed="0.062198"/>
+</kw>
+<doc>Opens the Qabrains homepage in the specified browser.</doc>
+<status status="PASS" start="2026-05-20T12:39:46.571913" elapsed="24.405844"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:40:10.978384" level="INFO">Typing text 'invalid_user@qabrains.com' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:40:10.977975" elapsed="0.325122"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:40:11.303749" level="INFO">Typing text 'Password123' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:40:11.303361" elapsed="0.226181"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:40:11.531127" level="INFO">Clicking button 'xpath://*[@id="home-page"]/div/div[1]/form/button'.</msg>
+<arg>${LOGIN_BUTTON_XPATH}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:40:11.530204" elapsed="0.858946"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${expected}</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-05-20T12:40:12.389715" elapsed="2.294944"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:40:14.703859" level="INFO">Current page contains text 'Your email is invalid!'.</msg>
+<arg>${expected}</arg>
+<arg>10s</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-20T12:40:14.684998" elapsed="0.019618"/>
+</kw>
+<arg>${INVALID_EMAIL}</arg>
+<arg>${VALID_PASSWORD}</arg>
+<arg>${INVALID_EMAIL_MESSAGE}</arg>
+<doc>Logs in with various combinations of invalid email and password, and verifies the appropriate error messages.</doc>
+<status status="PASS" start="2026-05-20T12:39:46.571209" elapsed="28.133657"/>
+</kw>
+<kw name="Invalid Login Scenarios" owner="MyKeywords">
+<kw name="Open Homepage" owner="MyKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:40:14.707820" level="INFO">Opening browser 'Chrome' to base url 'https://practice.qabrains.com'.</msg>
+<msg time="2026-05-20T12:40:15.136624" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-20T12:40:14.707523" elapsed="26.651423"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-20T12:40:41.359231" elapsed="0.085164"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${EMAIL_FIELD_ID}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T12:40:41.445107" elapsed="0.084537"/>
+</kw>
+<doc>Opens the Qabrains homepage in the specified browser.</doc>
+<status status="PASS" start="2026-05-20T12:40:14.706916" elapsed="26.822883"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:40:41.530459" level="INFO">Typing text 'qa_testers@qabrains.com' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:40:41.529999" elapsed="0.380539"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:40:41.911755" level="INFO">Typing text 'invalid_password' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:40:41.910933" elapsed="0.279069"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:40:42.192530" level="INFO">Clicking button 'xpath://*[@id="home-page"]/div/div[1]/form/button'.</msg>
+<arg>${LOGIN_BUTTON_XPATH}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:40:42.190814" elapsed="0.187595"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${expected}</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-05-20T12:40:42.378693" elapsed="4.645227"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:40:47.039693" level="INFO">Current page contains text 'Your password is invalid!'.</msg>
+<arg>${expected}</arg>
+<arg>10s</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-20T12:40:47.024301" elapsed="0.015566"/>
+</kw>
+<arg>${VALID_EMAIL}</arg>
+<arg>${INVALID_PASSWORD}</arg>
+<arg>${INVALID_PASSWORD_MESSAGE}</arg>
+<doc>Logs in with various combinations of invalid email and password, and verifies the appropriate error messages.</doc>
+<status status="PASS" start="2026-05-20T12:40:14.705670" elapsed="32.334424"/>
+</kw>
+<kw name="Invalid Login Scenarios" owner="MyKeywords">
+<kw name="Open Homepage" owner="MyKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:40:47.042822" level="INFO">Opening browser 'Chrome' to base url 'https://practice.qabrains.com'.</msg>
+<msg time="2026-05-20T12:40:47.231478" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-20T12:40:47.042392" elapsed="15.019813"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-20T12:41:02.062739" elapsed="0.117479"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${EMAIL_FIELD_ID}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-20T12:41:02.180784" elapsed="0.113673"/>
+</kw>
+<doc>Opens the Qabrains homepage in the specified browser.</doc>
+<status status="PASS" start="2026-05-20T12:40:47.041869" elapsed="15.252843"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:41:02.295673" level="INFO">Typing text 'invalid_user@qabrains.com' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:41:02.295051" elapsed="0.254578"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:41:02.550907" level="INFO">Typing text 'invalid_password' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:41:02.550273" elapsed="0.178124"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:41:02.729518" level="INFO">Clicking button 'xpath://*[@id="home-page"]/div/div[1]/form/button'.</msg>
+<arg>${LOGIN_BUTTON_XPATH}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-20T12:41:02.728861" elapsed="0.149560"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${expected}</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-05-20T12:41:02.878809" elapsed="6.390406"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-20T12:41:09.286854" level="INFO">Current page contains text 'Your email and password both are invalid!'.</msg>
+<arg>${expected}</arg>
+<arg>10s</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-20T12:41:09.269570" elapsed="0.017464"/>
+</kw>
+<arg>${INVALID_EMAIL}</arg>
+<arg>${INVALID_PASSWORD}</arg>
+<arg>${BOTH_INVALID_MESSAGE}</arg>
+<doc>Logs in with various combinations of invalid email and password, and verifies the appropriate error messages.</doc>
+<status status="PASS" start="2026-05-20T12:40:47.040872" elapsed="22.246334"/>
+</kw>
+<doc>This test case verifies that appropriate error messages are displayed for invalid login attempts.</doc>
+<status status="PASS" start="2026-05-20T12:39:46.570222" elapsed="82.717607"/>
+</test>
+<doc>Validate the homepage and login functionality of the Qabrains website using the Page Object Approach.</doc>
+<status status="PASS" start="2026-05-20T12:38:42.899518" elapsed="146.389703"/>
+</suite>
+<statistics>
+<total>
+<stat pass="5" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="PageObjectApproach homepage login" id="s1" pass="5" fail="0" skip="0">PageObjectApproach homepage login</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-05-20T12:38:44.168129" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<msg time="2026-05-20T12:38:54.228396" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<msg time="2026-05-20T12:39:12.324961" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<msg time="2026-05-20T12:39:30.290957" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<msg time="2026-05-20T12:39:46.784254" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<msg time="2026-05-20T12:40:15.136624" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+<msg time="2026-05-20T12:40:47.231478" level="WARN">The chromedriver version (147.0.7727.116) detected in PATH at C:\E.A. Okwara\Drivers\chromedriver.exe might not be compatible with the detected chrome version (148.0.7778.168); currently, chromedriver 148.0.7778.178 is recommended for chrome 148.*, so it is advised to delete the driver in PATH and retry</msg>
+</errors>
+</robot>
